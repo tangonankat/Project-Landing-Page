@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Lumere Store</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/IMAGES/lumereLogo.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Lumere</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="../index.html#home">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="aboutUs.html">About</a></li>
+                    <li><a href="#contact" class="active">Contact</a></li>
+                    <li><a href="addToCart.html"><i class="fas fa-shopping-cart"></i> Cart (0)</a></li>
+                    <li><button id="theme-toggle" class="theme-toggle" title="Toggle dark mode"><i class="fas fa-moon"></i></button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="hero" style="background-image: linear-gradient(135deg, rgba(var(--primary-color-rgb), 0.85), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1920&auto=format&fit=crop'); height: 60vh;">
+        <div class="hero-content">
+            <h2>Get In Touch</h2>
+            <p>We're here to help. Send us a message and we'll respond within 24 hours.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Details -->
+    <section style="padding: 5rem 0; background: var(--bg-primary);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 2rem; text-align: center;">Send Message</h2>
+                    <form id="contact-form" style="background: var(--bg-secondary); padding: 2.5rem; border-radius: 20px; box-shadow: 0 15px 40px var(--card-shadow);">
+                        <div style="display: grid; gap: 1.5rem;">
+                            <div>
+                                <input type="text" id="name" placeholder="Your Name" required style="width: 100%; padding: 1rem; border: 2px solid var(--text-muted); border-radius: 10px; font-size: 1rem; transition: border-color 0.3s;">
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <input type="email" id="email" placeholder="Email Address" required style="padding: 1rem; border: 2px solid var(--text-muted); border-radius: 10px; font-size: 1rem;">
+                                <input type="tel" id="phone" placeholder="Phone (optional)" style="padding: 1rem; border: 2px solid var(--text-muted); border-radius: 10px; font-size: 1rem;">
+                            </div>
+                            <input type="text" id="subject" placeholder="Subject" required style="width: 100%; padding: 1rem; border: 2px solid var(--text-muted); border-radius: 10px; font-size: 1rem;">
+                            <textarea id="message" placeholder="Your Message" rows="6" required style="width: 100%; padding: 1rem; border: 2px solid var(--text-muted); border-radius: 10px; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
+                            <button type="submit" class="cta-button" style="background: var(--primary-color); width: 100%; padding: 1.2rem; font-size: 1.1rem;">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Details -->
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 2rem; text-align: center;">Contact Information</h2>
+                    <div style="background: var(--bg-secondary); padding: 2.5rem; border-radius: 20px; box-shadow: 0 15px 40px var(--card-shadow); height: fit-content;">
+                        <div style="display: grid; gap: 2rem; text-align: center;">
+                            <div>
+                                <i class="fas fa-map-marker-alt" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                                <h3>Visit Us</h3>
+                                <p>123 Gov. Pack rd.<br>University of the Cordilleras, Baguio City<br>Philippines 2600</p>
+                            </div>
+                            <div>
+                                <i class="fas fa-phone" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                                <h3>Call Us</h3>
+                                <p>(+63) 927 123 4567<br>Mon-Fri 9AM-6PM</p>
+                            </div>
+                            <div>
+                                <i class="fas fa-envelope" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                                <h3>Email Us</h3>
+                                <p>lumerestore@gmail.com<br>Response within 24hrs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Map -->
+    <section style="padding: 4rem 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem;">Our Location</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.912567890123!2d120.5960!3d16.4023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c83954e9776b%3A0x1a4e2f5a1f6b3c5d!2sBaguio%2C%20Benguet%2C%20Philippines!5e0!3m2!1sen!2sus!4v1690000000000" 
+                    width="100%" height="500" style="border: 0; border-radius: 20px;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section style="padding: 5rem 0; background: var(--bg-primary);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem;">Frequently Asked Questions</h2>
+            <div style="max-width: 800px; margin: 0 auto; display: grid; gap: 1rem;">
+                <div class="faq-item" style="background: var(--bg-secondary); border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px var(--card-shadow);">
+                    <div style="padding: 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 500;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block';">
+                        <span>How long does shipping take?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div style="display: none; padding: 0 1.5rem 1.5rem; color: var(--text-secondary);">
+                        Most orders ship within 1-2 business days. Metro Manila delivery in 1-3 days, provincial 3-7 days.
+                    </div>
+                </div>
+                <div class="faq-item" style="background: var(--bg-secondary); border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px var(--card-shadow);">
+                    <div style="padding: 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 500;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block';">
+                        <span>What is your return policy?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div style="display: none; padding: 0 1.5rem 1.5rem; color: var(--text-secondary);">
+                        30-day hassle-free returns on all products. Items must be unused with original packaging.
+                    </div>
+                </div>
+                <div class="faq-item" style="background: var(--bg-secondary); border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px var(--card-shadow);">
+                    <div style="padding: 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 500;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block';">
+                        <span>Do you offer international shipping?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div style="display: none; padding: 0 1.5rem 1.5rem; color: var(--text-secondary);">
+                        Currently Philippines only. International shipping coming soon!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lumere</h3>
+                    <p>Your trusted source for premium electronics and home essentials.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumere Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script>
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const name = document.getElementById('name').value;
+            alert(`Thank you, ${name}! Your message has been sent. We'll reply within 24 hours.`);
+            this.reset();
+        });
+
+        // Smooth FAQ toggle
+        document.querySelectorAll('.faq-item > div[onclick]').forEach(item => {
+            item.style.transition = 'all 0.3s ease';
+        });
+    </script>
+</body>
+</html>

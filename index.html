@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumere Store - Premium Electronics & Home Goods</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/IMAGES/lumereLogo.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#home" style="text-decoration: none;"><h1>Lumere</h1></a>
+            </div>
+<nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="HTML/product.html">Products</a></li>
+                    <li><a href="HTML/aboutUs.html">About</a></li>
+                    <li><a href="HTML/contact.html">Contact</a></li>
+                    <li><a href="HTML/addToCart.html" aria-label="View shopping cart"><i class="fas fa-shopping-cart"></i> Cart (0)</a></li>
+                    <li><button id="theme-toggle" class="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+    <!-- Hero Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Discover Premium Electronics & Home Goods</h2>
+            <p>Upgrade your lifestyle with our curated collection of high-quality products.</p>
+            <a href="#products" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="products-header" style="justify-content: center;">
+                <h2>Featured Products</h2>
+            </div>
+            <div class="products-grid" id="featured-products-grid">
+                <!-- Products dynamically rendered by script.js -->
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="HTML/product.html" class="cta-button">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+                <div class="testimonials-grid" id="testimonials-container">
+                    <div class="testimonial active">
+                        <img src="/IMAGES/jed.png" alt="Sarah J." class="avatar">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        <p>"Amazing quality and fast delivery! Highly recommend Kenjews."</p>
+                        <h4>- Jedrick So</h4>
+                    </div>
+                    <div class="testimonial">
+                        <img src="/IMAGES/errol.png" alt="Mike T." class="avatar">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        <p>"The headphones are fantastic. Best purchase this year!"</p>
+                        <h4>- Errol Ventura</h4>
+                    </div>
+                    <div class="testimonial">
+                        <img src="/IMAGES/jeff.png" alt="Emily R." class="avatar">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        <p>"Smart lights transformed my home. Great value."</p>
+                        <h4>- Jeff Paciteng</h4>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Lumere</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted Partner in Premium Living</h3>
+                    <p>At Lumere, we curate the finest electronics and home goods to elevate your everyday life. Founded in 2020, our mission is to bring innovation and quality directly to your doorstep.</p>
+                    <p>With a passion for design and technology, we partner with top global brands to offer products that blend functionality, style, and sustainability.</p>
+                </div>
+                <ul class="about-stats">
+                    <li><i class="fas fa-store"></i><strong>50+&nbsp;</strong> Premium Brands</li>
+                    <li><i class="fas fa-users"></i><strong>10K+&nbsp;</strong> Happy Customers</li>
+                    <li><i class="fas fa-shipping-fast"></i><strong>99%&nbsp;</strong> On-time Delivery</li>
+                    <li><i class="fas fa-award"></i><strong>5-Star&nbsp;</strong> Rating</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lumere</h3>
+                    <p>Your trusted source for premium electronics and home essentials.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: lumere@gmail.com<br>Phone: (+63) 927 123 4567</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumere Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

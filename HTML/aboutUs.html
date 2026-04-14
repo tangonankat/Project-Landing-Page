@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Lumere Store</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/IMAGES/lumereLogo.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Lumere</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="#about" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="addToCart.html"><i class="fas fa-shopping-cart"></i> Cart (0)</a></li>
+                    <li><button id="theme-toggle" class="theme-toggle" title="Toggle dark mode"><i class="fas fa-moon"></i></button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Hero -->
+    <section class="hero" style="background-image: linear-gradient(135deg, rgba(var(--primary-color-rgb), 0.85), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=1920&auto=format&fit=crop'); height: 70vh;">
+        <div class="hero-content">
+            <h2>Our Story</h2>
+            <p>From a small garage startup to Philippines' leading premium electronics retailer. Crafted with passion since 2020.</p>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="about" style="padding: 5rem 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 4rem;">Our Journey</h2>
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <div style="position: relative; padding-left: 3rem;">
+                    <!-- Timeline Line -->
+                    <div style="position: absolute; left: 1.5rem; top: 0; bottom: 0; width: 4px; background: linear-gradient(to bottom, var(--primary-color), var(--accent-color)); border-radius: 2px;"></div>
+                    
+                    <div class="timeline-item" style="margin-bottom: 4rem; position: relative;">
+                        <div style="width: 16px; height: 16px; background: var(--primary-color); border-radius: 50%; position: absolute; left: -48px; top: 12px; box-shadow: 0 0 0 4px white;"></div>
+                        <div style="background: var(--bg-secondary); padding: 2rem; border-radius: 20px; box-shadow: 0 15px 40px var(--card-shadow); margin-left: 2rem;">
+                            <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">2020 - Founded</h3>
+                            <p>Started in a small garage in Manila with 5 products and big dreams.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" style="margin-bottom: 4rem; position: relative;">
+                        <div style="width: 16px; height: 16px; background: var(--accent-color); border-radius: 50%; position: absolute; left: -48px; top: 12px; box-shadow: 0 0 0 4px white;"></div>
+                        <div style="background: var(--bg-secondary); padding: 2rem; border-radius: 20px; box-shadow: 0 15px 40px var(--card-shadow); margin-left: 2rem;">
+                            <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">2022 - First Store</h3>
+                            <p>Opened first physical store in Makati, expanded to 100+ premium brands.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" style="margin-bottom: 4rem; position: relative;">
+                        <div style="width: 16px; height: 16px; background: var(--primary-color); border-radius: 50%; position: absolute; left: -48px; top: 12px; box-shadow: 0 0 0 4px white;"></div>
+                        <div style="background: var(--bg-secondary); padding: 2rem; border-radius: 20px; box-shadow: 0 15px 40px var(--card-shadow); margin-left: 2rem;">
+                            <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">2026 - Nationwide</h3>
+                            <p>10K+ customers, nationwide delivery, 5-star rating across platforms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section style="padding: 5rem 0; background: var(--bg-primary);">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem;">Meet Our Team</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; max-width: 900px; margin: 0 auto;">
+                <div class="product-card" style="text-align: center; padding-bottom: 2rem;">
+                    <img src="/IMAGES/kenjung.jpg" alt="Kenjung CEO" style="width: 100%; height: 400px; object-fit: contain; object-position: center; border-radius: 15px 15px 0 0;">
+                    <h3 style="padding: 1.5rem 1.5rem 0.5rem;">Kent ALfred T. Tangonan</h3>
+                    <p style="color: var(--primary-color); font-weight: 600; margin-bottom: 1rem;">Founder & CEO</p>
+                    <p style="padding: 0 1.5rem 1.5rem; color: var(--text-secondary);">Visionary behind Lumere, 10+ years in tech retail. Passionate about sustainable innovation.</p>
+                    <div class="social-icons" style="justify-content: center;">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="product-card" style="text-align: center; padding-bottom: 2rem;">
+                    <img src="/IMAGES/kezea.jpg" alt="Kezea Operations" style="width: 100%; height: 400px; object-fit: contain; object-position: center; border-radius: 15px 15px 0 0;">
+                    <h3 style="padding: 1.5rem 1.5rem 0.5rem;">Kezea L. Bucad</h3>
+                    <p style="color: var(--primary-color); font-weight: 600; margin-bottom: 1rem;">Operations Director</p>
+                    <p style="padding: 0 1.5rem 1.5rem; color: var(--text-secondary);">Logistics wizard ensuring every order arrives perfectly and on time.</p>
+                    <div class="social-icons" style="justify-content: center;">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Stats -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--primary-color);">Our Mission</h3>
+                    <p style="font-size: 1.2rem; line-height: 1.8; color: var(--text-secondary);">To make premium technology accessible to every Filipino home, blending cutting-edge innovation with sustainable practices and exceptional customer service.</p>
+                    <h3 style="font-size: 1.8rem; margin: 2rem 0 1rem; color: var(--primary-color);">Our Values</h3>
+                    <ul style="list-style: none; font-size: 1.1rem; color: var(--text-secondary);">
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--accent-color); margin-right: 1rem;"></i>Quality Above All</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--accent-color); margin-right: 1rem;"></i>Customer First</li>
+                        <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--accent-color); margin-right: 1rem;"></i>Sustainable Innovation</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent-color); margin-right: 1rem;"></i>Community Driven</li>
+                    </ul>
+                </div>
+                <ul class="about-stats" id="stats">
+                    <li><i class="fas fa-store"></i><span class="stat-number" data-target="50">50</span><span>+ Premium Brands</span></li>
+                    <li><i class="fas fa-users"></i><span class="stat-number" data-target="10000">100,000</span><span>+ Happy Customers</span></li>
+                    <li><i class="fas fa-shipping-fast"></i><span class="stat-number" data-target="99">99</span><span>% On-time Delivery</span></li>
+                    <li><i class="fas fa-award"></i><span class="stat-number" data-target="5">5</span><span>-Star Rating</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding: 4rem 0; text-align: center; background: linear-gradient(135deg, var(--primary-color), var(--primary-hover)); color: white;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Ready to Elevate Your Lifestyle?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 2rem; opacity: 0.9;">Join thousands of satisfied customers today.</p>
+            <a href="../index.html#products" class="cta-button" style="background: var(--accent-color); color: #333; font-size: 1.2rem; padding: 1.2rem 3rem;">Shop Premium Collection</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lumere</h3>
+                    <p>Elevating Filipino homes with premium technology since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="contact.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumere Store. All rights reserved. | Baguio, Philippines</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script>
+        // Animated stats counter
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.dataset.target);
+                const increment = target / 200;
+                let current = 0;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target;
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current);
+                    }
+                }, 20);
+            });
+        }
+
+        // Trigger stats animation on scroll
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateStats();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+        document.getElementById('stats')?.addEventListener('DOMContentLoaded', statsObserver.observe(this));
+    </script>
+</body>
+</html>
